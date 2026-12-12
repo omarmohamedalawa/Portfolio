@@ -2,7 +2,10 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/HeroImage.jpg" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="%PUBLIC_URL%/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%PUBLIC_URL%/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#000000" />
     <title>Omar Alawa | AI &amp; Data Product Engineer</title>
@@ -13,8 +16,9 @@
     <meta name="author" content="Omar Alawa" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://omarmohamedalawa.github.io/Portfolio/" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/HeroImage.jpg" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <meta name="application-name" content="Omar Alawa" />
+    <meta name="apple-mobile-web-app-title" content="Omar Alawa" />
 
     <!-- Open Graph -->
     <meta property="og:site_name" content="Omar Alawa" />
@@ -25,7 +29,12 @@
       content="AI & Data Product Engineer based in Cairo, Egypt. I build end-to-end data and AI products: data warehouses, ERP integrations, Power BI, and LLM-based automation."
     />
     <meta property="og:url" content="https://omarmohamedalawa.github.io/Portfolio/" />
-    <meta property="og:image" content="https://omarmohamedalawa.github.io/Portfolio/HeroImage.jpg" />
+    <meta property="og:image" content="https://omarmohamedalawa.github.io/Portfolio/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Omar Alawa, AI &amp; Data Product Engineer" />
+    <meta property="og:locale" content="en_US" />
     <meta property="profile:first_name" content="Omar" />
     <meta property="profile:last_name" content="Alawa" />
     <meta property="profile:username" content="omarmohamedalawa" />
@@ -37,47 +46,68 @@
       name="twitter:description"
       content="AI & Data Product Engineer based in Cairo, Egypt. Data warehouses, ERP integrations, Power BI, and LLM-based automation."
     />
-    <meta name="twitter:image" content="https://omarmohamedalawa.github.io/Portfolio/HeroImage.jpg" />
+    <meta name="twitter:image" content="https://omarmohamedalawa.github.io/Portfolio/og-image.png" />
+    <meta name="twitter:image:alt" content="Omar Alawa, AI &amp; Data Product Engineer" />
 
     <!-- Structured data for search and AI engines -->
     <script type="application/ld+json">
-    {
+{
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Omar Alawa",
-      "url": "https://omarmohamedalawa.github.io/Portfolio/",
-      "image": "https://omarmohamedalawa.github.io/Portfolio/HeroImage.jpg",
-      "jobTitle": "AI & Data Product Engineer",
-      "description": "AI & Data Product Engineer based in Cairo, Egypt. Builds end-to-end data and AI products: ERP/POS/HIS integrations, data warehouses, Power BI, and LLM-based automation.",
-      "email": "mailto:omarmohamed2591999@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Cairo",
-        "addressCountry": "EG"
-      },
-      "nationality": "Egyptian",
-      "sameAs": [
-        "https://www.linkedin.com/in/omaralawa/",
-        "https://github.com/omarmohamedalawa",
-        "https://www.instagram.com/omarmohamedalawa/",
-        "https://www.facebook.com/omarmohamedalawa/"
-      ],
-      "knowsAbout": [
-        "Data Engineering",
-        "Business Intelligence",
-        "Power BI",
-        "SQL",
-        "Python",
-        "Machine Learning",
-        "LLM Automation",
-        "Retrieval-Augmented Generation",
-        "S&OP Planning",
-        "Data Warehousing"
-      ],
-      "alumniOf": [
+      "@graph": [
         {
-          "@type": "CollegeOrUniversity",
-          "name": "El-Shorouk Academy, Cairo"
+          "@type": "WebSite",
+          "@id": "https://omarmohamedalawa.github.io/Portfolio/#website",
+          "name": "Omar Alawa",
+          "alternateName": [
+            "عمر علاوه",
+            "omarmohamedalawa.github.io"
+          ],
+          "url": "https://omarmohamedalawa.github.io/Portfolio/",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://omarmohamedalawa.github.io/Portfolio/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://omarmohamedalawa.github.io/Portfolio/#person",
+          "name": "Omar Alawa",
+          "alternateName": "عمر علاوه",
+          "url": "https://omarmohamedalawa.github.io/Portfolio/",
+          "image": "https://omarmohamedalawa.github.io/Portfolio/icon-512.png",
+          "jobTitle": "AI & Data Product Engineer",
+          "description": "AI & Data Product Engineer based in Cairo, Egypt. Builds end-to-end data and AI products: ERP/POS/HIS integrations, data warehouses, Power BI, and LLM-based automation.",
+          "email": "mailto:omarmohamed2591999@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Cairo",
+            "addressCountry": "EG"
+          },
+          "nationality": "Egyptian",
+          "sameAs": [
+            "https://www.linkedin.com/in/omaralawa/",
+            "https://github.com/omarmohamedalawa",
+            "https://www.instagram.com/omarmohamedalawa/",
+            "https://www.facebook.com/omarmohamedalawa/"
+          ],
+          "knowsAbout": [
+            "Data Engineering",
+            "Business Intelligence",
+            "Power BI",
+            "SQL",
+            "Python",
+            "Machine Learning",
+            "LLM Automation",
+            "Retrieval-Augmented Generation",
+            "S&OP Planning",
+            "Data Warehousing"
+          ],
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "El-Shorouk Academy, Cairo"
+            }
+          ]
         }
       ]
     }
